@@ -1,5 +1,6 @@
-def add_numbers(a, b):
-    result = a+b
-    return result
+import os
 
-password = "admin123"
+def add_numbers(a: int, b: int) -> int:
+    return a + b
+
+password = os.environ.get("APP_PASSWORD")
